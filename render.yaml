@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: rinda-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node src/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: RINDA_JWT_SECRET
+        generateValue: true
+      - key: RINDA_MAX_UPLOAD_MB
+        value: "25"
+      - key: RINDA_LOCATION_RETENTION_HOURS
+        value: "72"

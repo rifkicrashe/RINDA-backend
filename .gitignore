@@ -1,0 +1,14 @@
+node_modules/
+data/
+uploads/*
+!uploads/.gitkeep
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.pem
+*.key
+*.jks
+*.keystore
